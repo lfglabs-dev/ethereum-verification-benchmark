@@ -38,6 +38,8 @@ class LeanDiagnosticsAndChecksTests(unittest.TestCase):
             return 99, "unexpected command"
 
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(lean_tools, "LEAN_CHECK_MODE", "file"), mock.patch.object(
+            lean_check, "LEAN_CHECK_BACKEND", "lake"
+        ), mock.patch.object(
             lean_tools, "_run_lean_command", fake_run
         ):
             code, output = lean_tools._run_lean_module(
@@ -54,6 +56,29 @@ class LeanDiagnosticsAndChecksTests(unittest.TestCase):
             [
                 ["lake", "env", "lean", "Benchmark/Generated/Sample.lean"],
                 ["lake", "build", "Benchmark.Generated.Sample"],
+            ],
+        )
+
+    def test_file_check_prefers_turbo_lean_eval_when_available(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(
+            lean_check, "LEAN_CHECK_BACKEND", "auto"
+        ), mock.patch.object(
+            lean_check, "_resolve_turbo_lean_bin", return_value="/usr/local/bin/turbo-lean"
+        ), mock.patch.object(
+            lean_check, "_workspace_lean_path", return_value="/tmp/lean_path"
+        ):
+            cmd = lean_check._lean_file_check_command(Path(tmp), "Benchmark/Generated/Sample.lean", 120)
+
+        self.assertEqual(
+            cmd,
+            [
+                "/usr/local/bin/turbo-lean",
+                "eval",
+                "--timeout-ms",
+                "120000",
+                "--lean-path",
+                "/tmp/lean_path",
+                "Benchmark/Generated/Sample.lean",
             ],
         )
 

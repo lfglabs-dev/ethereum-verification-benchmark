@@ -68,8 +68,8 @@ try:
     from ..lean_check import (
         FAILURE_HINTS, LEAN_CHECK_MODE, LEAN_CHECK_TIMEOUT_SECONDS, _classify_lean_failure,
         _compact_lean_output, _constants_from_text, _extract_goal_blocks, _first_meaningful_lean_error,
-        _goal_diagnostics, _hint_for_failure, _proof_result_diagnostics, _run_lean_command,
-        _split_goal_context,
+        _goal_diagnostics, _hint_for_failure, _lean_file_check_command, _proof_result_diagnostics,
+        _run_lean_command, _split_goal_context,
     )
     from ..proof_patch import (
         FORBIDDEN_PROOF_RE, _candidate_from_response, _contains_forbidden_proof_token, _decl_basename,
@@ -89,8 +89,8 @@ except ImportError:
     from lean_check import (
         FAILURE_HINTS, LEAN_CHECK_MODE, LEAN_CHECK_TIMEOUT_SECONDS, _classify_lean_failure,
         _compact_lean_output, _constants_from_text, _extract_goal_blocks, _first_meaningful_lean_error,
-        _goal_diagnostics, _hint_for_failure, _proof_result_diagnostics, _run_lean_command,
-        _split_goal_context,
+        _goal_diagnostics, _hint_for_failure, _lean_file_check_command, _proof_result_diagnostics,
+        _run_lean_command, _split_goal_context,
     )
     from proof_patch import (
         FORBIDDEN_PROOF_RE, _candidate_from_response, _contains_forbidden_proof_token, _decl_basename,
@@ -530,7 +530,8 @@ def _run_lean_module(
     if timeout_seconds is None:
         timeout_seconds = LEAN_CHECK_TIMEOUT_SECONDS
     if file_rel and LEAN_CHECK_MODE == "file":
-        code, output = _run_lean_command(workspace, ["lake", "env", "lean", file_rel], timeout_seconds)
+        file_cmd = _lean_file_check_command(workspace, file_rel, timeout_seconds)
+        code, output = _run_lean_command(workspace, file_cmd, timeout_seconds)
         # Fall back to a module build when the file check fails for build-graph
         # reasons (stale or missing dependency oleans), not proof reasons.
         lowered = output.lower()

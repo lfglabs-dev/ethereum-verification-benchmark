@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import os
 import re
+import shutil
 import signal
 import subprocess
 from pathlib import Path
@@ -19,7 +20,58 @@ except ImportError:
 
 LEAN_CHECK_TIMEOUT_SECONDS = int(os.environ.get("DEFAULT_HARNESS_LEAN_CHECK_TIMEOUT_SECONDS", os.environ.get("GAZELLA_LEAN_CHECK_TIMEOUT_SECONDS", "240")))
 
-LEAN_CHECK_MODE = os.environ.get("DEFAULT_HARNESS_CHECK_MODE", "file").strip().lower()  # "file" = lake env lean <editable>, "module" = lake build
+LEAN_CHECK_MODE = os.environ.get("DEFAULT_HARNESS_CHECK_MODE", "file").strip().lower()  # "file" = turbo-lean eval / lake env lean <editable>, "module" = lake build
+LEAN_CHECK_BACKEND = os.environ.get("DEFAULT_HARNESS_LEAN_BACKEND", "auto").strip().lower()  # "auto" | "turbo" | "lake"
+
+_WORKSPACE_LEAN_PATH_CACHE: dict[Path, str | None] = {}
+
+
+def _resolve_turbo_lean_bin() -> str | None:
+    if LEAN_CHECK_BACKEND == "lake":
+        return None
+    if os.environ.get("SANDBOXED_COMPUTE_POLICY") == "remote_required":
+        return None
+    for env_var in ("DEFAULT_HARNESS_TURBO_LEAN_BIN", "TURBO_LEAN_BIN"):
+        cand = os.environ.get(env_var, "").strip()
+        if cand and os.access(cand, os.X_OK):
+            return cand
+    return shutil.which("turbo-lean")
+
+
+def _workspace_lean_path(workspace: Path) -> str | None:
+    key = workspace.resolve()
+    if key in _WORKSPACE_LEAN_PATH_CACHE:
+        return _WORKSPACE_LEAN_PATH_CACHE[key]
+    try:
+        proc = subprocess.run(
+            ["lake", "env", "printenv", "LEAN_PATH"],
+            cwd=workspace,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+        value = proc.stdout.strip() if proc.returncode == 0 else ""
+    except (OSError, subprocess.SubprocessError):
+        value = ""
+    _WORKSPACE_LEAN_PATH_CACHE[key] = value or None
+    return _WORKSPACE_LEAN_PATH_CACHE[key]
+
+
+def _lean_file_check_command(workspace: Path, file_rel: str, timeout_seconds: int) -> list[str]:
+    turbo = _resolve_turbo_lean_bin()
+    if turbo:
+        lean_path = _workspace_lean_path(workspace)
+        if lean_path:
+            return [
+                turbo,
+                "eval",
+                "--timeout-ms",
+                str(int(timeout_seconds) * 1000),
+                "--lean-path",
+                lean_path,
+                file_rel,
+            ]
+    return ["lake", "env", "lean", file_rel]
 
 def _run_lean_command(workspace: Path, command: list[str], timeout_seconds: int) -> tuple[int, str]:
     with verify_lease(label="lean_check"):
