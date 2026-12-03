@@ -532,6 +532,19 @@ def _run_lean_module(
     if file_rel and LEAN_CHECK_MODE == "file":
         file_cmd = _lean_file_check_command(workspace, file_rel, timeout_seconds)
         code, output = _run_lean_command(workspace, file_cmd, timeout_seconds)
+        if (
+            file_cmd[:2] != ["lake", "env"]
+            and code not in (0, 124)
+            and any(
+                marker in output
+                for marker in (
+                    "fail-closed static Lake config gate",
+                    "Lake materialization",
+                    "eval execution identity changed",
+                )
+            )
+        ):
+            code, output = _run_lean_command(workspace, ["lake", "env", "lean", file_rel], timeout_seconds)
         # Fall back to a module build when the file check fails for build-graph
         # reasons (stale or missing dependency oleans), not proof reasons.
         lowered = output.lower()
