@@ -137,8 +137,8 @@ PUBLIC_MODEL_ALIASES: dict[str, dict[str, str]] = {
     },
     "google/gemini-4-argon-eap": {
         "model_provider_id": "google",
-        "model_name": "gemini-4-argon-eap",
-        "display_name": "gemini-4-argon-eap",
+        "model_name": "gemini-4-argon",
+        "display_name": "gemini-4-argon",
         "inference_provider_id": "google",
         "inference_model_id": "google/gemini-4-argon-eap",
     },

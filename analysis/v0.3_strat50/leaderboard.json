@@ -113,7 +113,7 @@
     {
       "rank": 1,
       "panel": "STRAT-50",
-      "model": "google/gemini-4-argon-eap",
+      "model": "google/gemini-4-argon",
       "route_label": "native_provider",
       "lane_state": "completed",
       "profile": "p4_normal",

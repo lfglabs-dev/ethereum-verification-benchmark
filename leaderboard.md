@@ -1,13 +1,13 @@
 # Ethereum Verification Benchmark Leaderboard
 
-Benchmark version `0.3` · generated 2026-10-18 16:22Z
+Benchmark version `0.3` · generated 2026-12-03 14:38Z
 
 Complete rows are eligible for rank comparisons. Partial rows are shown for transparency and excluded from complete-rank comparisons.
 
 | Rank | Model | Status | Verified | Prompt tok | Completion tok | Caveats |
 |---:|---|---|---:|---:|---:|---|
 | 1 | claude-opus-5.5 | `complete` | 27/50 | 4417877 | 248913 | - |
-| 2 | gemini-4-argon-eap | `complete` | 27/50 | 2731536 | 549256 | - |
+| 2 | gemini-4-argon | `complete` | 27/50 | 2731536 | 549256 | - |
 | 3 | gpt-6-astra | `complete` | 23/50 | 2423205 | 187694 | - |
 | 4 | gpt-6.1-sol | `complete` | 22/50 | 2034472 | 145594 | - |
 | 5 | muse-wonder-1.0 | `complete` | 19/50 | 2955107 | 670892 | - |

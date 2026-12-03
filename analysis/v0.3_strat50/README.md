@@ -115,7 +115,7 @@ Twelve complete 50-task cohorts and one quota-blocked cohort (`kimi/k3-256k`) we
 
 | Rank | Model | Solved | Valid Verdicts | Solve Rate | Total Tokens | Total Requests | Cum. Time (s) | Notes |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | **`google/gemini-4-argon-eap`** | **27** | 50/50 | **54.0%** | 3,280,792 | 475 | 13,134.5 | Evaluated on fixed harness (`a05b165` + `a8843ba`; pre-fix baseline was `20/50 = 40.0%`). |
+| 1 | **`google/gemini-4-argon`** | **27** | 50/50 | **54.0%** | 3,280,792 | 475 | 13,134.5 | Evaluated on fixed harness (`a05b165` + `a8843ba`; pre-fix baseline was `20/50 = 40.0%`). |
 | 1 (tie) | **`anthropic/claude-opus-5-5`** | **27** | 50/50 | **54.0%** | 4,666,790 | 502 | 9,835.3 | Evaluated on fixed harness (`a05b165` + `a8843ba`; pre-fix baseline was `8/50 = 16.0%`). |
 | 3 | **`openai/gpt-6-astra`** | **23** | 50/50 | **46.0%** | 2,610,899 | 593 | 28,909.6 | Native provider route, evaluated on fixed harness. |
 | 4 | **`openai/gpt-6.1-sol`** | **22** | 50/50 | **44.0%** | 2,180,066 | 560 | 24,340.0 | Native provider route (re-verified with skeleton theorem resolution). |

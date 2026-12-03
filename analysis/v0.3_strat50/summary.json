@@ -18,7 +18,7 @@
       "cum_elapsed_seconds": 9835.3
     },
     {
-      "model": "google/gemini-4-argon-eap",
+      "model": "google/gemini-4-argon",
       "lane_state": "completed",
       "valid_completed": 50,
       "solved": 27,
