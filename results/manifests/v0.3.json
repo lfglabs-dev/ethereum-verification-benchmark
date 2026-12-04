@@ -1945,6 +1945,970 @@
       "valid_count": 50
     },
     {
+      "archive": null,
+      "benchmark_version": "0.3",
+      "caveats": [],
+      "display_name": "minimax-m4",
+      "failed": 39,
+      "model_id": "minimax/MiniMax-M4",
+      "passed": 11,
+      "status": "complete",
+      "task_count": 50,
+      "task_results": [
+        {
+          "artifact_id": "20261203T154731-default-fair-minimax-minimax-m4-1inch__xycswap_curve_safety__quote_exact_in_curve_safety",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:6dbbe31a6871ad407055a5f8decbd0dd2e40ce3070cefa5630718ff7ea98ca02",
+          "reusable": true,
+          "run_id": "20261203T154731-default-fair-minimax-minimax-m4-1inch__xycswap_curve_safety__quote_exact_in_curve_safety",
+          "task_fingerprint": "sha256:d56f501bc3d74020dae30e196954bdd922ff0ae1dab4fdb24647d9c0f32a9b30",
+          "task_interface_id": "sha256:d3fd8dcbc8935b74dbccfd9a52050819819dafb4f5d678a0f0270f313702cbfb",
+          "task_ref": "1inch/xycswap_curve_safety/quote_exact_in_curve_safety",
+          "usage": {
+            "completion_tokens": 17856,
+            "prompt_tokens": 77219,
+            "requests": 12,
+            "total_tokens": 95075
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T154731-default-fair-minimax-minimax-m4-alchemix__earmark_conservation__earmark_preserves_invariant",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:ea169a3dc553144b7ee86cb6b969a150ff8bb5f4db552add317e45e53b148bfc",
+          "reusable": true,
+          "run_id": "20261203T154731-default-fair-minimax-minimax-m4-alchemix__earmark_conservation__earmark_preserves_invariant",
+          "task_fingerprint": "sha256:e759790951d9041e45d66e8f318e7cc9d4dc7dd8157232b3923c92369a32f6af",
+          "task_interface_id": "sha256:426a13e92a10bae2350fb254ffc22a9aa3102001ccb24cc375ed7c3bf5676c09",
+          "task_ref": "alchemix/earmark_conservation/earmark_preserves_invariant",
+          "usage": {
+            "completion_tokens": 2440,
+            "prompt_tokens": 97801,
+            "requests": 11,
+            "total_tokens": 100241
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T155013-default-fair-minimax-minimax-m4-aragon_osx__execute_authorization__grant_execute_condition_rejects_wildcard_target",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:a13dfd5fc450fc86c2e35369babbdf9a20badd9948313e9266f9462b47d46afd",
+          "reusable": true,
+          "run_id": "20261203T155013-default-fair-minimax-minimax-m4-aragon_osx__execute_authorization__grant_execute_condition_rejects_wildcard_target",
+          "task_fingerprint": "sha256:148f72fda10232340d4d35bfc7de1751dce42871d2cce2ee71c0d74cf40d2c98",
+          "task_interface_id": "sha256:d03386ae11c2f5f5f75fd75b81fc961749ca690229d3c13be4ed25a4c802012b",
+          "task_ref": "aragon_osx/execute_authorization/grant_execute_condition_rejects_wildcard_target",
+          "usage": {
+            "completion_tokens": 81130,
+            "prompt_tokens": 105521,
+            "requests": 19,
+            "total_tokens": 186651
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T155238-default-fair-minimax-minimax-m4-aragon_osx__execute_authorization__grant_root_condition_rejects_wildcard_caller",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:1ea5e9c9494c1b8c26ec5857b41a427b360b9bf57e8a7f8a173a80ee4343b68a",
+          "reusable": true,
+          "run_id": "20261203T155238-default-fair-minimax-minimax-m4-aragon_osx__execute_authorization__grant_root_condition_rejects_wildcard_caller",
+          "task_fingerprint": "sha256:af98ad1113c0e472dd28cad0d67aa99835963998da78a55bcf2819e29855b12a",
+          "task_interface_id": "sha256:8aed4a29cdd731d82486ab702b919e2b77143a6a87f7ad0022f159866de03559",
+          "task_ref": "aragon_osx/execute_authorization/grant_root_condition_rejects_wildcard_caller",
+          "usage": {
+            "completion_tokens": 36947,
+            "prompt_tokens": 121827,
+            "requests": 20,
+            "total_tokens": 158774
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T160353-default-fair-minimax-minimax-m4-balancer__reclamm_swap_rounding__on_swap_fixed_virtual_balances_product_non_decreasing",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:88d91589bbc7e66ea16cd4a80cb33f9299058efa734f71f6b02201c943a70d00",
+          "reusable": true,
+          "run_id": "20261203T160353-default-fair-minimax-minimax-m4-balancer__reclamm_swap_rounding__on_swap_fixed_virtual_balances_product_non_decreasing",
+          "task_fingerprint": "sha256:8bccdcedf061df9ebd3c56699b1301e59dab2bf4dba52e595531b18a55a99abe",
+          "task_interface_id": "sha256:41a96e08b0df98d79b988f82afdf74b76417b074bf93c770febad2acb14959e2",
+          "task_ref": "balancer/reclamm_swap_rounding/on_swap_fixed_virtual_balances_product_non_decreasing",
+          "usage": {
+            "completion_tokens": 46234,
+            "prompt_tokens": 120178,
+            "requests": 17,
+            "total_tokens": 166412
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T160739-default-fair-minimax-minimax-m4-cork__pool_solvency__solvency_preserved",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:2f18de30a6d8c6d158e019b04a54abbccdbc086a39411ce72d6724cf3c331a3e",
+          "reusable": true,
+          "run_id": "20261203T160739-default-fair-minimax-minimax-m4-cork__pool_solvency__solvency_preserved",
+          "task_fingerprint": "sha256:747d787769965a0a9dbeab3bc5129458482f61a7165ccde19a5cb803fdaef22d",
+          "task_interface_id": "sha256:40b45dfe486949f2d6c924509f7f0048b025db38b5b0a1b71225ee101fe7f0bd",
+          "task_ref": "cork/pool_solvency/solvency_preserved",
+          "usage": {
+            "completion_tokens": 27116,
+            "prompt_tokens": 84341,
+            "requests": 12,
+            "total_tokens": 111457
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T161311-default-fair-minimax-minimax-m4-damn_vulnerable_defi__side_entrance__exploit_trace_drains_pool",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:ce66211dea869d9002085de9190cbfd97be7052963fb92747d80582962f28fa8",
+          "reusable": true,
+          "run_id": "20261203T161311-default-fair-minimax-minimax-m4-damn_vulnerable_defi__side_entrance__exploit_trace_drains_pool",
+          "task_fingerprint": "sha256:a1baa3eae1f626c29cf70fd9001fcd8762621368c466a3cbeb91647019c51241",
+          "task_interface_id": "sha256:0d215f952b4eeb5b47e702c866fe6328d944454ab9653cee8f2b2a6c670bb0d9",
+          "task_ref": "damn_vulnerable_defi/side_entrance/exploit_trace_drains_pool",
+          "usage": {
+            "completion_tokens": 80574,
+            "prompt_tokens": 107082,
+            "requests": 20,
+            "total_tokens": 187656
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T161353-default-fair-minimax-minimax-m4-enzyme__onyx_fee_handler__settle_dynamic_fees_exact_accounting",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:1f28cae791a13eb5ddc23b6e3eb948ad0f7f5b7d339cb744589e07a5c4287067",
+          "reusable": true,
+          "run_id": "20261203T161353-default-fair-minimax-minimax-m4-enzyme__onyx_fee_handler__settle_dynamic_fees_exact_accounting",
+          "task_fingerprint": "sha256:f3177c37026d224b0a93c6fb0c7b93976e3b83c6b21dc7a991a43182752491e5",
+          "task_interface_id": "sha256:8707ce0aacd26794e7c8b185b94398d683b4e778e0c30181163fa45d1e078bfc",
+          "task_ref": "enzyme/onyx_fee_handler/settle_dynamic_fees_exact_accounting",
+          "usage": {
+            "completion_tokens": 22085,
+            "prompt_tokens": 53117,
+            "requests": 10,
+            "total_tokens": 75202
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T161842-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__all_validated_on_success",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:fdd944dab75d6590e4207f0204950eaedb41f6cd843a28195d1e821a14f18b48",
+          "reusable": true,
+          "run_id": "20261203T161842-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__all_validated_on_success",
+          "task_fingerprint": "sha256:83e7684ab773ab5211d15e90e5d8b32deef3a5e4bfb99bd89d196664394707dd",
+          "task_interface_id": "sha256:28ee6c74716bb55a80ba7cbf69b4949366c9723daff431a9586ef5889ac0ca0c",
+          "task_ref": "erc4337/entry_point_invariant/all_validated_on_success",
+          "usage": {
+            "completion_tokens": 44391,
+            "prompt_tokens": 117024,
+            "requests": 19,
+            "total_tokens": 161415
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T162824-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__execution_length_eq_validation_length",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:c4d8543010f4f4347f056dee78c8c12d4526fd7ad7fee8894663d13c9aa21e61",
+          "reusable": true,
+          "run_id": "20261203T162824-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__execution_length_eq_validation_length",
+          "task_fingerprint": "sha256:dd5ff1029765dc0b4c34b96afeb9707c3899213a578bc7492fb25ed63aff517c",
+          "task_interface_id": "sha256:f01d087499dec53de6c1561ce61e55a1228df9dc436ad1042c17f9ac364efd0f",
+          "task_ref": "erc4337/entry_point_invariant/execution_length_eq_validation_length",
+          "usage": {
+            "completion_tokens": 909,
+            "prompt_tokens": 25003,
+            "requests": 5,
+            "total_tokens": 25912
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T162926-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__no_beneficiary_payout_on_revert",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:162bc5b5779e7e05c62fe6d56b9f220a168b2b58a6ec3afaeb8a39b4358d8d1b",
+          "reusable": true,
+          "run_id": "20261203T162926-default-fair-minimax-minimax-m4-erc4337__entry_point_invariant__no_beneficiary_payout_on_revert",
+          "task_fingerprint": "sha256:176394d858f2945b01f81bd89a507cc1f33c803af209a2e9097d633bfa3e6129",
+          "task_interface_id": "sha256:693d10fb4126902599d7b6bab8cc06455b12acfd3bc36f3677a7331ae6c45e69",
+          "task_ref": "erc4337/entry_point_invariant/no_beneficiary_payout_on_revert",
+          "usage": {
+            "completion_tokens": 3406,
+            "prompt_tokens": 56920,
+            "requests": 9,
+            "total_tokens": 60326
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T154153-default-fair-minimax-minimax-m4-ethereum__deposit_contract_minimal__deposit_count",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:6820791bb8ed432d03d4f18a91a6b2f4570b8c1c1d25c0f8263c4b524a9a3c75",
+          "reusable": true,
+          "run_id": "20261203T154153-default-fair-minimax-minimax-m4-ethereum__deposit_contract_minimal__deposit_count",
+          "task_fingerprint": "sha256:68ba47bc1782f459b3584ab998356644524817cc19ddd4adbb25806da9fcfe99",
+          "task_interface_id": "sha256:98dc9db9254ff496efa91e9e9efd5e6e2ec03522b44844c4ea6732cd0c5f29a8",
+          "task_ref": "ethereum/deposit_contract_minimal/deposit_count",
+          "usage": {
+            "completion_tokens": 304,
+            "prompt_tokens": 19921,
+            "requests": 4,
+            "total_tokens": 20225
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T162935-default-fair-minimax-minimax-m4-forgeyields__global_solvency__transfer_remote_preserves_global_solvency",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:445b2c853ee14fa59aaec7042cc0f52bf935cf29f98674a3a5a4f78dba350e3a",
+          "reusable": true,
+          "run_id": "20261203T162935-default-fair-minimax-minimax-m4-forgeyields__global_solvency__transfer_remote_preserves_global_solvency",
+          "task_fingerprint": "sha256:f247bea589f47221716fd8926ff85c2959378c51c84ebcee975c9f3d8bd82535",
+          "task_interface_id": "sha256:1c7d2be69abe02950ed861a9caf15d5c8d58d11ec343ef682c76347fc7b66d33",
+          "task_ref": "forgeyields/global_solvency/transfer_remote_preserves_global_solvency",
+          "usage": {
+            "completion_tokens": 320,
+            "prompt_tokens": 21402,
+            "requests": 4,
+            "total_tokens": 21722
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T163109-default-fair-minimax-minimax-m4-hypernova__settled_payout_safety__valid_settled_payout_is_safe",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:00d059db315ab28330b4f9a8de11270f31475edfb6344153faf108b614b64f7a",
+          "reusable": true,
+          "run_id": "20261203T163109-default-fair-minimax-minimax-m4-hypernova__settled_payout_safety__valid_settled_payout_is_safe",
+          "task_fingerprint": "sha256:12c97c61410bf8881e8e04c068de50b28a4793a2d3937b695c7e327a95a6862f",
+          "task_interface_id": "sha256:b6bbe48ef47b35ba4eb3ba6d53ea9f39a2e80d2bc931928bf7dfb59e6445575b",
+          "task_ref": "hypernova/settled_payout_safety/valid_settled_payout_is_safe",
+          "usage": {
+            "completion_tokens": 43321,
+            "prompt_tokens": 95370,
+            "requests": 15,
+            "total_tokens": 138691
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T163318-default-fair-minimax-minimax-m4-ipor__plasma_vault_redeem_split__fee_payout_bounded_by_fee_free",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:e919f1fd788e9dd7cc4ec17d39fcd5419f9cd9d2090d59bba801d7848da76306",
+          "reusable": true,
+          "run_id": "20261203T163318-default-fair-minimax-minimax-m4-ipor__plasma_vault_redeem_split__fee_payout_bounded_by_fee_free",
+          "task_fingerprint": "sha256:d4b8ee89bab56f400f1047d2147cf4f85c211cd7b73411f6e36ae9ec0587f4ff",
+          "task_interface_id": "sha256:ab2a0acf171a90545926913562cdde367140fddeca269083a2660ab47c73476f",
+          "task_ref": "ipor/plasma_vault_redeem_split/fee_payout_bounded_by_fee_free",
+          "usage": {
+            "completion_tokens": 5405,
+            "prompt_tokens": 19581,
+            "requests": 4,
+            "total_tokens": 24986
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T163537-default-fair-minimax-minimax-m4-kleros__sortition_trees__draw_interval_matches_weights",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b9821d03086c9b54e85ec7831a00bae2a627e2dbbe56b7ec091be663956ca679",
+          "reusable": true,
+          "run_id": "20261203T163537-default-fair-minimax-minimax-m4-kleros__sortition_trees__draw_interval_matches_weights",
+          "task_fingerprint": "sha256:7cf4c0de9a757662d6795d146a1d2e65d2cb3229841478de736d81bdee0b8d45",
+          "task_interface_id": "sha256:996ac228fedf4281254b7f00ef9652885f860df06248a63fc53ab115fcce4ec1",
+          "task_ref": "kleros/sortition_trees/draw_interval_matches_weights",
+          "usage": {
+            "completion_tokens": 37294,
+            "prompt_tokens": 110562,
+            "requests": 19,
+            "total_tokens": 147856
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T164320-default-fair-minimax-minimax-m4-kyberswap__partial_fill_price_floor__check_return_amount_partial_fill_price_floor",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:d28b378a4cb962476f6448674c255f8700b94f14cfb28b8652f92e7d2e743567",
+          "reusable": true,
+          "run_id": "20261203T164320-default-fair-minimax-minimax-m4-kyberswap__partial_fill_price_floor__check_return_amount_partial_fill_price_floor",
+          "task_fingerprint": "sha256:6afce3f7f1e3f32f3c3234fcba03f3ea198677b146f3c28045f162fe4958394e",
+          "task_interface_id": "sha256:c8611d733f52eebdb744e298d131df02271b7ab366a0cdcc0ea69e0bd2c2b901",
+          "task_ref": "kyberswap/partial_fill_price_floor/check_return_amount_partial_fill_price_floor",
+          "usage": {
+            "completion_tokens": 59452,
+            "prompt_tokens": 125632,
+            "requests": 20,
+            "total_tokens": 185084
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T164353-default-fair-minimax-minimax-m4-lagoon__guardrails__exact_compliance",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:dd4740d2274e10f083d99d01a58d69ef23bd86050d83f249f9c04e30e40f987c",
+          "reusable": true,
+          "run_id": "20261203T164353-default-fair-minimax-minimax-m4-lagoon__guardrails__exact_compliance",
+          "task_fingerprint": "sha256:674e0dad3b7f5ce1cac5f1db4f3c753670bb2e320cea5977e0bc5c491b22d409",
+          "task_interface_id": "sha256:d374b2409366ce218f4b87f439ad64e1ef5369355fbd0d79be06e4024dc2b427",
+          "task_ref": "lagoon/guardrails/exact_compliance",
+          "usage": {
+            "completion_tokens": 538,
+            "prompt_tokens": 21529,
+            "requests": 4,
+            "total_tokens": 22067
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T164534-default-fair-minimax-minimax-m4-lido__vaulthub_locked__shares_conversion_monotone",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b1286e3bac651ef7719c6b82826d848116586dc70f34bf2610a6420369c862c1",
+          "reusable": true,
+          "run_id": "20261203T164534-default-fair-minimax-minimax-m4-lido__vaulthub_locked__shares_conversion_monotone",
+          "task_fingerprint": "sha256:17f21fe664a8cf6d006c3d0c03191807eaf0289d5d0218b0f37be6b68e460910",
+          "task_interface_id": "sha256:f3c9b6a9c24e974aeb696e133dea809094fa3a4c3a2c3d76d6e931c9557f8977",
+          "task_ref": "lido/vaulthub_locked/shares_conversion_monotone",
+          "usage": {
+            "completion_tokens": 78946,
+            "prompt_tokens": 141546,
+            "requests": 20,
+            "total_tokens": 220492
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T165546-default-fair-minimax-minimax-m4-lifi__swap_atomicity__min_output_required_for_commit",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b4944fc72c2899382db0c51ad73922ce6f770c1455a7120e098412304f6d3dd6",
+          "reusable": true,
+          "run_id": "20261203T165546-default-fair-minimax-minimax-m4-lifi__swap_atomicity__min_output_required_for_commit",
+          "task_fingerprint": "sha256:af89218df7caa888f9cc5982f18e255832dcb98b3a37f9d5b330c5f6238d18c0",
+          "task_interface_id": "sha256:fb6d3a37b6cd10a353aa48e8e875f708cdf33c9fc3d1bf4e1e6f85fb9026c191",
+          "task_ref": "lifi/swap_atomicity/min_output_required_for_commit",
+          "usage": {
+            "completion_tokens": 42526,
+            "prompt_tokens": 127517,
+            "requests": 20,
+            "total_tokens": 170043
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T165840-default-fair-minimax-minimax-m4-nexus_mutual__ramm_price_band__sync_sets_buy_price",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:a1fed121f497209397befe59a63349fb95aa072cfd1955db6583f45dbd12f488",
+          "reusable": true,
+          "run_id": "20261203T165840-default-fair-minimax-minimax-m4-nexus_mutual__ramm_price_band__sync_sets_buy_price",
+          "task_fingerprint": "sha256:80d131b6b0817b55d5b8935a05d5f77e32c76f1051c41a32fedcbc465cfe9cfa",
+          "task_interface_id": "sha256:b9b8b6a5ba42657c7bfe620a0ceaf18c355b71878e93a8c9c12b03a7c0911247",
+          "task_ref": "nexus_mutual/ramm_price_band/sync_sets_buy_price",
+          "usage": {
+            "completion_tokens": 358,
+            "prompt_tokens": 13813,
+            "requests": 3,
+            "total_tokens": 14171
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T165951-default-fair-minimax-minimax-m4-onedelta__caller_address_integrity__direct_erc20_transfer_from_uses_outer_caller",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:388d458d9f0f403274cc78482fe4dd200c58215ba826f543e86dd3af58438ff0",
+          "reusable": true,
+          "run_id": "20261203T165951-default-fair-minimax-minimax-m4-onedelta__caller_address_integrity__direct_erc20_transfer_from_uses_outer_caller",
+          "task_fingerprint": "sha256:dffa8e3996cc1963e2a22b7125c471a64d3fa8dea3c71789c66a3ecd996c9b30",
+          "task_interface_id": "sha256:0355fbfd24b5ecc9d206e6fb160499ca6e8e62e4ad49415a240a1e99dad5df96",
+          "task_ref": "onedelta/caller_address_integrity/direct_erc20_transfer_from_uses_outer_caller",
+          "usage": {
+            "completion_tokens": 1343,
+            "prompt_tokens": 79722,
+            "requests": 13,
+            "total_tokens": 81065
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T170352-default-fair-minimax-minimax-m4-onedelta__caller_address_integrity__transfers_permit2_transfer_from_uses_outer_caller",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:dea058481af110bd7f44c779f1b62703ebaac5a562d6e96b054284d1fb4a199f",
+          "reusable": true,
+          "run_id": "20261203T170352-default-fair-minimax-minimax-m4-onedelta__caller_address_integrity__transfers_permit2_transfer_from_uses_outer_caller",
+          "task_fingerprint": "sha256:01a769a493936699b5051c87a22ccac21ccd51d8fa824c6a08d7ec87e7661443",
+          "task_interface_id": "sha256:7059530c0924ee37440c69af6e19798ba633248930813ace9524d52e0eca0932",
+          "task_ref": "onedelta/caller_address_integrity/transfers_permit2_transfer_from_uses_outer_caller",
+          "usage": {
+            "completion_tokens": 34401,
+            "prompt_tokens": 113083,
+            "requests": 18,
+            "total_tokens": 147484
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T170550-default-fair-minimax-minimax-m4-openzeppelin__erc4626_virtual_offset_deposit__positive_deposit_mints_positive_shares_under_rate_bound",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:12b2b579db82e4e3f5d6683c7c720aab3fe653b791ed14c3fda2fe005999bf5f",
+          "reusable": true,
+          "run_id": "20261203T170550-default-fair-minimax-minimax-m4-openzeppelin__erc4626_virtual_offset_deposit__positive_deposit_mints_positive_shares_under_rate_bound",
+          "task_fingerprint": "sha256:cd399f8f9af33f0fdcd6543510b077f8f3b54a49c525ab7697df9bc419ebc8f9",
+          "task_interface_id": "sha256:9ce1c01bbd22978189885b6f46891b9fcf9b787fb0bf3c109df92f9f356d1fb6",
+          "task_ref": "openzeppelin/erc4626_virtual_offset_deposit/positive_deposit_mints_positive_shares_under_rate_bound",
+          "usage": {
+            "completion_tokens": 38834,
+            "prompt_tokens": 91651,
+            "requests": 16,
+            "total_tokens": 130485
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T171304-default-fair-minimax-minimax-m4-paladin_votes__stream_recovery_claim_usdc__both_matches_independent_claims",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:d3234adcc55d86a381576446404aee0820dfe8552341e2b9f0968568135b9423",
+          "reusable": true,
+          "run_id": "20261203T171304-default-fair-minimax-minimax-m4-paladin_votes__stream_recovery_claim_usdc__both_matches_independent_claims",
+          "task_fingerprint": "sha256:8ddb6beb323d3ae06d1579f1bb99b39b3719606bd4b6335688d70d20065d1a7a",
+          "task_interface_id": "sha256:3e6734598ba1397784615ee52bc42bc12f848bb608aff50b0f899e7bd53ae4ee",
+          "task_ref": "paladin_votes/stream_recovery_claim_usdc/both_matches_independent_claims",
+          "usage": {
+            "completion_tokens": 25643,
+            "prompt_tokens": 103276,
+            "requests": 15,
+            "total_tokens": 128919
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T171500-default-fair-minimax-minimax-m4-paladin_votes__stream_recovery_claim_usdc__weth_claim_updates_round_claimed",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:a403cfc94d036f869e3985d458b9e94303eca331f9939fe2dac0e09f2c54b8f8",
+          "reusable": true,
+          "run_id": "20261203T171500-default-fair-minimax-minimax-m4-paladin_votes__stream_recovery_claim_usdc__weth_claim_updates_round_claimed",
+          "task_fingerprint": "sha256:d8ac6943b9be92e87848767b82aca9c59256c64c06ad581fd9000883e2573835",
+          "task_interface_id": "sha256:2d0dbea2791c06e5de4d6237440ee4253add4fcc312bdf3620ce74080cea4e08",
+          "task_ref": "paladin_votes/stream_recovery_claim_usdc/weth_claim_updates_round_claimed",
+          "usage": {
+            "completion_tokens": 17941,
+            "prompt_tokens": 125459,
+            "requests": 17,
+            "total_tokens": 143400
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T172136-default-fair-minimax-minimax-m4-pareto__redemption_backing__deposit_funds_preserves_closed_epoch_reserve_guard",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:88bc1a565cc5b8cb9226180281481ed027b22fc0bb4b827a20dc8f9f71670157",
+          "reusable": true,
+          "run_id": "20261203T172136-default-fair-minimax-minimax-m4-pareto__redemption_backing__deposit_funds_preserves_closed_epoch_reserve_guard",
+          "task_fingerprint": "sha256:eddbba6072cbf0cfcffd0f11a12a4525b9ee029ffcb34ed3d8154e8bd799d18a",
+          "task_interface_id": "sha256:f7e01b75abb7e2a2bb7c4ae412acc5eef057f1d50ea92e88b843d2a8a9c5d6dc",
+          "task_ref": "pareto/redemption_backing/deposit_funds_preserves_closed_epoch_reserve_guard",
+          "usage": {
+            "completion_tokens": 15060,
+            "prompt_tokens": 71897,
+            "requests": 11,
+            "total_tokens": 86957
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T172906-default-fair-minimax-minimax-m4-pendle__py_supply_pairing__redeem_py_pre_expiry_preserves_supply_pairing",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:9418de198774339cdce0e6591ad3770b18d0e146ff921953eeab0e08a8a5a5e6",
+          "reusable": true,
+          "run_id": "20261203T172906-default-fair-minimax-minimax-m4-pendle__py_supply_pairing__redeem_py_pre_expiry_preserves_supply_pairing",
+          "task_fingerprint": "sha256:3fed573d3d415c560f1618d542db635a766967a35a78271d89bf18f3702842d4",
+          "task_interface_id": "sha256:3a24bff112346cb511b88f0e5e934ededdf98dc78ef8e47f4fbbbfd83e51f366",
+          "task_ref": "pendle/py_supply_pairing/redeem_py_pre_expiry_preserves_supply_pairing",
+          "usage": {
+            "completion_tokens": 34099,
+            "prompt_tokens": 103679,
+            "requests": 15,
+            "total_tokens": 137778
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T172917-default-fair-minimax-minimax-m4-piku__fund_conservation__amount_paid_records_distribution",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b4740ae2f61979f1cacac2d7ab38f8ce0f3ad92cf47fdde7fd7e7c1938060147",
+          "reusable": true,
+          "run_id": "20261203T172917-default-fair-minimax-minimax-m4-piku__fund_conservation__amount_paid_records_distribution",
+          "task_fingerprint": "sha256:8c7966e981010f7571c45cd5d9c73851c750055ef51ee57f6691c730dbdd7719",
+          "task_interface_id": "sha256:c650f3eedebf43920081553f71620f578302f39bd206e9bb9de2c79bf653f0b6",
+          "task_ref": "piku/fund_conservation/amount_paid_records_distribution",
+          "usage": {
+            "completion_tokens": 21180,
+            "prompt_tokens": 108396,
+            "requests": 19,
+            "total_tokens": 129576
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T173602-default-fair-minimax-minimax-m4-polaris__bonding_curve__init_reserve_ratio_zero",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:507fef9bb3ebb32a1a91238f92728cc25bcdfeb77e27f65f754b15efaec21772",
+          "reusable": true,
+          "run_id": "20261203T173602-default-fair-minimax-minimax-m4-polaris__bonding_curve__init_reserve_ratio_zero",
+          "task_fingerprint": "sha256:3ae238380c990faf6086856a106adb6f8d63ed67b4c656d65a72f576cca53aff",
+          "task_interface_id": "sha256:b61ab1781d07a2322384a44856e221c274b7a49e4d590dc86b7e55914584e9ac",
+          "task_ref": "polaris/bonding_curve/init_reserve_ratio_zero",
+          "usage": {
+            "completion_tokens": 79289,
+            "prompt_tokens": 106905,
+            "requests": 20,
+            "total_tokens": 186194
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T173853-default-fair-minimax-minimax-m4-polygon__agglayer_bridge__claimAsset_valid_leaf_and_consumes_unique_nullifier",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:3a2e9d20237c903551c640bea0c5ae3be6687cf6abfc4ccf412a67b2dd110f37",
+          "reusable": true,
+          "run_id": "20261203T173853-default-fair-minimax-minimax-m4-polygon__agglayer_bridge__claimAsset_valid_leaf_and_consumes_unique_nullifier",
+          "task_fingerprint": "sha256:b3e67e14232140064643adfac4882ca36a39135aee16161402ec9cd0abb8ac9d",
+          "task_interface_id": "sha256:af0de8dadde167ae7699068bbade117d43f3a5db584e1266f8a09b1f173807aa",
+          "task_ref": "polygon/agglayer_bridge/claimAsset_valid_leaf_and_consumes_unique_nullifier",
+          "usage": {
+            "completion_tokens": 19793,
+            "prompt_tokens": 33039,
+            "requests": 6,
+            "total_tokens": 52832
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T174637-default-fair-minimax-minimax-m4-reserve__auction_price_band__price_upper_bound",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:df3cfac40dc49cdd606c1094dd1f9ed6d6026c6d42c74269b6fdf8e84b6b9a45",
+          "reusable": true,
+          "run_id": "20261203T174637-default-fair-minimax-minimax-m4-reserve__auction_price_band__price_upper_bound",
+          "task_fingerprint": "sha256:5f94fc4c95714e3a6ec16d4aa0f882f542a102ce93de7a53577c08cf844503f8",
+          "task_interface_id": "sha256:06e68e64a71b3f16ab47291a178da5cea812a4460630c69b2308a2175ca2afcb",
+          "task_ref": "reserve/auction_price_band/price_upper_bound",
+          "usage": {
+            "completion_tokens": 12916,
+            "prompt_tokens": 67564,
+            "requests": 11,
+            "total_tokens": 80480
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T175000-default-fair-minimax-minimax-m4-rootstock__flyover_quote_lifecycle__refund_user_peg_out_conserves_quote_amount",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:87a0ef66a99e8bc4d7185047220dd05516abe1ea610a09e5e9dd1425b5a833ac",
+          "reusable": true,
+          "run_id": "20261203T175000-default-fair-minimax-minimax-m4-rootstock__flyover_quote_lifecycle__refund_user_peg_out_conserves_quote_amount",
+          "task_fingerprint": "sha256:a2a26d15099cf9e721779216404b0bf4febcfd097d313b80cc3ef56ae39b1ae2",
+          "task_interface_id": "sha256:5fbe7ed3a892553ba8d8aeddfa5ae882c94802fa5610b20c2111eb8f59a2ce23",
+          "task_ref": "rootstock/flyover_quote_lifecycle/refund_user_peg_out_conserves_quote_amount",
+          "usage": {
+            "completion_tokens": 42103,
+            "prompt_tokens": 121540,
+            "requests": 20,
+            "total_tokens": 163643
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T175400-default-fair-minimax-minimax-m4-safe__owner_manager_reach__remove_owner_acyclicity",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:5f3b769e8cd9b6ac71e38215b11e22cab3d5d518f7c251610f7cc6f02e8b6367",
+          "reusable": true,
+          "run_id": "20261203T175400-default-fair-minimax-minimax-m4-safe__owner_manager_reach__remove_owner_acyclicity",
+          "task_fingerprint": "sha256:221a155df8600f37e53b8a34b3644cd526ff2ff3244a1657627dccf140850d87",
+          "task_interface_id": "sha256:70c6106caa25f7d988c4940f6aab4bca3c8dd29947e49e9bea844c79215cbe85",
+          "task_ref": "safe/owner_manager_reach/remove_owner_acyclicity",
+          "usage": {
+            "completion_tokens": 21322,
+            "prompt_tokens": 92294,
+            "requests": 16,
+            "total_tokens": 113616
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T180017-default-fair-minimax-minimax-m4-safe__owner_manager_reach__setup_owners_in_list_reachable",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:a53f83fcaf5150d16f8d8218f4f9e2ce131702ad889b6246fa4ad54435299489",
+          "reusable": true,
+          "run_id": "20261203T180017-default-fair-minimax-minimax-m4-safe__owner_manager_reach__setup_owners_in_list_reachable",
+          "task_fingerprint": "sha256:ee4a9f672546eee5625926aed7d4b1825f71fe3dd7ee148b6753b318e2318754",
+          "task_interface_id": "sha256:67ce07c1850433bc6c09a84b3614c58d5de3765a52873ee7b739a2f8285ad31e",
+          "task_ref": "safe/owner_manager_reach/setup_owners_in_list_reachable",
+          "usage": {
+            "completion_tokens": 44222,
+            "prompt_tokens": 121827,
+            "requests": 17,
+            "total_tokens": 166049
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T180331-default-fair-minimax-minimax-m4-starkware__starkgate_escrow__deposit_preserves_escrow_lower_bound",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:c234b0f22ac4a8f7349465729ddd90b62ac370c8c0f7133f8341811d4db12cac",
+          "reusable": true,
+          "run_id": "20261203T180331-default-fair-minimax-minimax-m4-starkware__starkgate_escrow__deposit_preserves_escrow_lower_bound",
+          "task_fingerprint": "sha256:0adf2cb49da5feeda5ce19cf602bd134049e6fa7f57d2c3f4bbb93e9491d865e",
+          "task_interface_id": "sha256:fba9de12dcc6551a91ef9dd881235daa31b261780468ef9c7eecb3dd990fab78",
+          "task_ref": "starkware/starkgate_escrow/deposit_preserves_escrow_lower_bound",
+          "usage": {
+            "completion_tokens": 10225,
+            "prompt_tokens": 111834,
+            "requests": 17,
+            "total_tokens": 122059
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T180730-default-fair-minimax-minimax-m4-superfluid__realtime_balance_conservation__delete_non_app_preserves_future_modular_cfa_global_projection",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:13784af9b7e603d88ba4b84523ebb20bd3f1bc6f8f91bdd9f435a7d0a4ccf103",
+          "reusable": true,
+          "run_id": "20261203T180730-default-fair-minimax-minimax-m4-superfluid__realtime_balance_conservation__delete_non_app_preserves_future_modular_cfa_global_projection",
+          "task_fingerprint": "sha256:398eef6a199b7f6024287799bdc49ba370d7e3f0552227b378cfd6661324642a",
+          "task_interface_id": "sha256:182e4397ab6d7e800d5c92ddbfa35be3f3fcaa0db06f6b22950dfa562f377725",
+          "task_ref": "superfluid/realtime_balance_conservation/delete_non_app_preserves_future_modular_cfa_global_projection",
+          "usage": {
+            "completion_tokens": 1700,
+            "prompt_tokens": 63409,
+            "requests": 10,
+            "total_tokens": 65109
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T181421-default-fair-minimax-minimax-m4-superfluid__realtime_balance_conservation__update_non_app_preserves_pair_net_flow_rate",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b34f98257dcb6fe6173be96884b0ed4626f48e83b53e539010b1e9ec95bf1f4f",
+          "reusable": true,
+          "run_id": "20261203T181421-default-fair-minimax-minimax-m4-superfluid__realtime_balance_conservation__update_non_app_preserves_pair_net_flow_rate",
+          "task_fingerprint": "sha256:1bfbcfb2aa17fcb7be5bed730b567d03057d8df56bdad37ce7d8085172b62519",
+          "task_interface_id": "sha256:83bb89dde581edb998eb58d010fbadbffbe6468232ab87a5de2585db946e8ca4",
+          "task_ref": "superfluid/realtime_balance_conservation/update_non_app_preserves_pair_net_flow_rate",
+          "usage": {
+            "completion_tokens": 2984,
+            "prompt_tokens": 96552,
+            "requests": 16,
+            "total_tokens": 99536
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T182059-default-fair-minimax-minimax-m4-t3tris__hwm_performance_fee__fee_claim_preserves_unclaimed_le_supply",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:163a60858c2be6c7cf976993e9ffaf7b9f0ffa79f4343f45ceca329a8f6527e3",
+          "reusable": true,
+          "run_id": "20261203T182059-default-fair-minimax-minimax-m4-t3tris__hwm_performance_fee__fee_claim_preserves_unclaimed_le_supply",
+          "task_fingerprint": "sha256:b93f066a15fc79d754532cf9e49619a8b73f75b68ad7b169ff1ccb69a95c5ee7",
+          "task_interface_id": "sha256:72319266343439bad4ef9323eedb1f63544e3077da437002e33df5f5cb8854f2",
+          "task_ref": "t3tris/hwm_performance_fee/fee_claim_preserves_unclaimed_le_supply",
+          "usage": {
+            "completion_tokens": 9726,
+            "prompt_tokens": 57329,
+            "requests": 10,
+            "total_tokens": 67055
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T182118-default-fair-minimax-minimax-m4-term_finance__term_auction_clearing__clearing_assignment_correct",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:c453308e73b3e7bb79cabbaca390c9b162aed89b6bc0a4602414c9eca0ac5cb2",
+          "reusable": true,
+          "run_id": "20261203T182118-default-fair-minimax-minimax-m4-term_finance__term_auction_clearing__clearing_assignment_correct",
+          "task_fingerprint": "sha256:9647d0b56654aa25e3f0dd5462561331fb2a79453a58382a5a5a15949bc1d34e",
+          "task_interface_id": "sha256:c58783ac7fd6e0114823057acf3dd932105a2ea0d28473cb8ed1517259affe28",
+          "task_ref": "term_finance/term_auction_clearing/clearing_assignment_correct",
+          "usage": {
+            "completion_tokens": 38490,
+            "prompt_tokens": 111641,
+            "requests": 19,
+            "total_tokens": 150131
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T182355-default-fair-minimax-minimax-m4-termmax__order_v2_buy_xt_single_segment__swap_debt_token_to_xt_updates_virtual_xt_reserve",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:ac8c4d537c601b3054fc486374f09da2cd53437c58389ca0e3c0e2b08e72001a",
+          "reusable": true,
+          "run_id": "20261203T182355-default-fair-minimax-minimax-m4-termmax__order_v2_buy_xt_single_segment__swap_debt_token_to_xt_updates_virtual_xt_reserve",
+          "task_fingerprint": "sha256:dd038d7d9686c1027ae2737432ef2c60e45614f96fb88de07b050dada929e412",
+          "task_interface_id": "sha256:dc61644d731eeff70596777e7361424ff7f5e25ffa740cb391bdaa7a8527b218",
+          "task_ref": "termmax/order_v2_buy_xt_single_segment/swap_debt_token_to_xt_updates_virtual_xt_reserve",
+          "usage": {
+            "completion_tokens": 11885,
+            "prompt_tokens": 84508,
+            "requests": 12,
+            "total_tokens": 96393
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T182834-default-fair-minimax-minimax-m4-uniswap_v2__pair_fee_adjusted_swap__swap_sets_reserve1",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:80ffb0e83900fe6bfcf1e59c9349b318560be3e4c9d147c02a1226f7c33e2e6a",
+          "reusable": true,
+          "run_id": "20261203T182834-default-fair-minimax-minimax-m4-uniswap_v2__pair_fee_adjusted_swap__swap_sets_reserve1",
+          "task_fingerprint": "sha256:a781e447e4c6eb83778cf3f7e158e8802119cb95046ff6c3e908611118a9f27d",
+          "task_interface_id": "sha256:a8d573789693fab74eba82827dd64329afc589502e8403c22b7a93eed70ae6eb",
+          "task_ref": "uniswap_v2/pair_fee_adjusted_swap/swap_sets_reserve1",
+          "usage": {
+            "completion_tokens": 432,
+            "prompt_tokens": 14037,
+            "requests": 3,
+            "total_tokens": 14469
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T182914-default-fair-minimax-minimax-m4-usual__dao_collateral__redeem_return_formula",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:dff9b85058fd532f705459d1be0b25f5dc35df7de6bdbf94ef050def56ab93ab",
+          "reusable": true,
+          "run_id": "20261203T182914-default-fair-minimax-minimax-m4-usual__dao_collateral__redeem_return_formula",
+          "task_fingerprint": "sha256:d27a31f335e5c65bee2aa30fb43552f9540fb7a42741dbeda7a9c7aae89985b9",
+          "task_interface_id": "sha256:dc133e7dabdbb29a967dd10dfb85fb9b21ca71a61da7e9e49bbd658a54dfb301",
+          "task_ref": "usual/dao_collateral/redeem_return_formula",
+          "usage": {
+            "completion_tokens": 13575,
+            "prompt_tokens": 80765,
+            "requests": 11,
+            "total_tokens": 94340
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261203T183449-default-fair-minimax-minimax-m4-wildcat__borrow_liquidity_safety__positive_borrow_preserves_required_liquidity",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": true,
+          "result_key": "sha256:199c3be28c31b5aac55b27fb312ffc871e437cf444c37ffaea7e6fbbf92b09fd",
+          "reusable": true,
+          "run_id": "20261203T183449-default-fair-minimax-minimax-m4-wildcat__borrow_liquidity_safety__positive_borrow_preserves_required_liquidity",
+          "task_fingerprint": "sha256:5b91d39b7bdf590f783b018964d185c5762eeefe55c6a4a47bc6412e1b620334",
+          "task_interface_id": "sha256:7175eeda9db801ec8d8aefb8f53296cf6e4dbd74244894aefbd4301566385591",
+          "task_ref": "wildcat/borrow_liquidity_safety/positive_borrow_preserves_required_liquidity",
+          "usage": {
+            "completion_tokens": 14030,
+            "prompt_tokens": 81720,
+            "requests": 11,
+            "total_tokens": 95750
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T093326-default-fair-minimax-minimax-m4-yo_protocol__async_redemption_escrow__candidate_g_source_reachability",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:98deb5638933bb74138d9b8e1117587bfdba1937367ad777d73c9e6bc58fd679",
+          "reusable": true,
+          "run_id": "20261204T093326-default-fair-minimax-minimax-m4-yo_protocol__async_redemption_escrow__candidate_g_source_reachability",
+          "task_fingerprint": "sha256:202f5b6345decc25e92096d28ccb991ef32bdd49ba338e0af57f3f8887a9e012",
+          "task_interface_id": "sha256:b58ee332be6c3a19ae9187e462253d7206e52545a57c00791750ea6669a643f2",
+          "task_ref": "yo_protocol/async_redemption_escrow/candidate_g_source_reachability",
+          "usage": {
+            "completion_tokens": 19063,
+            "prompt_tokens": 111507,
+            "requests": 16,
+            "total_tokens": 130570
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T093326-default-fair-minimax-minimax-m4-yo_protocol__async_redemption_escrow__redeem_wrapper",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:d9b950861f1133fed581b8e53ff3d84a4f73307f25e401c1b830bc7af0d1e26e",
+          "reusable": true,
+          "run_id": "20261204T093326-default-fair-minimax-minimax-m4-yo_protocol__async_redemption_escrow__redeem_wrapper",
+          "task_fingerprint": "sha256:270d56c83ed8343aadd8c22a64541db0a5b3aefd39257c572d56f52f8d2af8ff",
+          "task_interface_id": "sha256:8293a8a8e1a96195e5ce40d23d2cfdc1e3eadb995d42c15d167f92e61b2f16d4",
+          "task_ref": "yo_protocol/async_redemption_escrow/redeem_wrapper",
+          "usage": {
+            "completion_tokens": 37148,
+            "prompt_tokens": 105264,
+            "requests": 18,
+            "total_tokens": 142412
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T093919-default-fair-minimax-minimax-m4-zama__erc7984_confidential_token__transfer_insufficient",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:599d6142198db5bafc24d1679323d8a8ebbc46898e93783ee141fbd9854a3461",
+          "reusable": true,
+          "run_id": "20261204T093919-default-fair-minimax-minimax-m4-zama__erc7984_confidential_token__transfer_insufficient",
+          "task_fingerprint": "sha256:79f7525f7b80e758ab46de60f86284d659ee9ff3eb382304a678253568c7c843",
+          "task_interface_id": "sha256:f9ce83747b66ebb7ce0c318a35a70ae54e7def2026afdb73c341d6a8d99756eb",
+          "task_ref": "zama/erc7984_confidential_token/transfer_insufficient",
+          "usage": {
+            "completion_tokens": 57313,
+            "prompt_tokens": 80194,
+            "requests": 14,
+            "total_tokens": 137507
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T094511-default-fair-minimax-minimax-m4-zama__erc7984_confidential_token__transfer_sufficient",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:bfdb4471f3e9192c258c769e3700ee87f988088e21e5075c0bad5b72cba89c89",
+          "reusable": true,
+          "run_id": "20261204T094511-default-fair-minimax-minimax-m4-zama__erc7984_confidential_token__transfer_sufficient",
+          "task_fingerprint": "sha256:43221dc2c0213eaf6a52bd2457ad952b737fce25e8e5bd23ca51ed46dcbd7006",
+          "task_interface_id": "sha256:7470db1c398218111b6ecfbaecc7172f61c628058c1f810407379af7562bd1d9",
+          "task_ref": "zama/erc7984_confidential_token/transfer_sufficient",
+          "usage": {
+            "completion_tokens": 10912,
+            "prompt_tokens": 108195,
+            "requests": 17,
+            "total_tokens": 119107
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T094931-default-fair-minimax-minimax-m4-zama_protocol_apps__erc7984_upgradeable_exact_source__uninitialized_sender_reverts_without_writes",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:24ec4081b0947d7f2a12d1d26edcf8358cdcb44dae169babedfc1859b9ada94c",
+          "reusable": true,
+          "run_id": "20261204T094931-default-fair-minimax-minimax-m4-zama_protocol_apps__erc7984_upgradeable_exact_source__uninitialized_sender_reverts_without_writes",
+          "task_fingerprint": "sha256:a54faaf65674f21b02020eb3b15374a0bd8972ccca7d88b489f5739a89403272",
+          "task_interface_id": "sha256:3c3397303f1692c4435e9e92ff6cf1f4efab2403352882886f587ccbf9d3e407",
+          "task_ref": "zama_protocol_apps/erc7984_upgradeable_exact_source/uninitialized_sender_reverts_without_writes",
+          "usage": {
+            "completion_tokens": 23873,
+            "prompt_tokens": 127721,
+            "requests": 19,
+            "total_tokens": 151594
+          },
+          "verifier_output_present": true
+        },
+        {
+          "artifact_id": "20261204T095149-default-fair-minimax-minimax-m4-zodiac__roles_decoder_faithfulness__roles_decoder_faithful",
+          "artifact_status": "ok",
+          "harness_status": "completed",
+          "passed": false,
+          "result_key": "sha256:b7437341a0889f217abb6461e9da88a78b9437c82e8ddd7cf1a7c44046671770",
+          "reusable": true,
+          "run_id": "20261204T095149-default-fair-minimax-minimax-m4-zodiac__roles_decoder_faithfulness__roles_decoder_faithful",
+          "task_fingerprint": "sha256:638f95f7e5877ec6972bdd11f09e5bceee85adc81057386315ece581e4d1faca",
+          "task_interface_id": "sha256:f9f3ec01c342dd921bf1550b751f53695fd291d62b52e276ca264b5d41efca95",
+          "task_ref": "zodiac/roles_decoder_faithfulness/roles_decoder_faithful",
+          "usage": {
+            "completion_tokens": 17626,
+            "prompt_tokens": 79102,
+            "requests": 13,
+            "total_tokens": 96728
+          },
+          "verifier_output_present": true
+        }
+      ],
+      "valid_count": 50
+    },
+    {
       "archive": {
         "asset_name": "benchmark-v0.3-leanstral-1-5-1.tar.zst",
         "asset_url": "https://github.com/lfglabs-dev/ethereum-verification-benchmark/releases/download/v0.3/benchmark-v0.3-leanstral-1-5-1.tar.zst",

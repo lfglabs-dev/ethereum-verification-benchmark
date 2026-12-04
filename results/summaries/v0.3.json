@@ -65,6 +65,30 @@
       "valid_count": 50
     },
     {
+      "archive": null,
+      "caveats": [],
+      "completion_tokens": 1308680,
+      "display_name": "minimax-m4",
+      "failed": 39,
+      "inference_model_id": "minimax/MiniMax-M4",
+      "inference_provider_id": "minimax",
+      "median_completion_tokens_to_pass": 909,
+      "median_prompt_tokens_to_pass": 21529,
+      "model": "minimax-m4",
+      "model_id": "minimax/minimax-m4",
+      "model_name": "minimax-m4",
+      "model_provider_id": "minimax",
+      "pass_rate": 0.22,
+      "passed": 11,
+      "prompt_tokens": 4317016,
+      "provider": "minimax",
+      "source_model_id": "minimax/MiniMax-M4",
+      "status": "complete",
+      "task_count": 50,
+      "total_tokens": 5625696,
+      "valid_count": 50
+    },
+    {
       "archive": {
         "asset_name": "benchmark-v0.3-leanstral-1-5-1.tar.zst",
         "asset_url": "https://github.com/lfglabs-dev/ethereum-verification-benchmark/releases/download/v0.3/benchmark-v0.3-leanstral-1-5-1.tar.zst",

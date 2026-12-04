@@ -7,7 +7,7 @@
   "environment_id": "sha256:c2b6593676b790a2ce3e0ba258b70438e286b809ff26811fe4099ff6d8dd897a",
   "harness_id": "sha256:98bbe897aa65ec83d32d577a183cea1a21ba6122851048d4c591f3f55c10c729",
   "panel_sha256": "sha256:6921cc27d522ecbfd0798e9bca9251526f10923855cc28dde4b22507f92eaf25",
-  "updated_at": "2026-10-18T16:22:09Z",
+  "updated_at": "2026-12-04T09:57:40Z",
   "scope": "STRAT-50 p4_normal (high budget) with reasoning_effort=low",
   "effort": {
     "profile": "p4_normal",
@@ -466,6 +466,42 @@
     {
       "rank": 9,
       "panel": "STRAT-50",
+      "model": "minimax/MiniMax-M4",
+      "route_label": "orb_routing",
+      "lane_state": "completed",
+      "profile": "p4_normal",
+      "reasoning_effort": "default",
+      "max_attempts": 16,
+      "max_tool_calls": 120,
+      "max_turns": 50,
+      "tasks_evaluated": 50,
+      "valid_verdicts": 50,
+      "solved": 11,
+      "genuine_fail": 39,
+      "infra_invalid": 0,
+      "skipped": 0,
+      "solve_rate_on_valid": 0.22,
+      "solve_rate_on_50": 0.22,
+      "total_tokens": 5625696,
+      "total_requests": 687,
+      "cum_elapsed_seconds": 23819.9,
+      "solved_tasks": [
+        "erc4337/entry_point_invariant/execution_length_eq_validation_length",
+        "erc4337/entry_point_invariant/no_beneficiary_payout_on_revert",
+        "ethereum/deposit_contract_minimal/deposit_count",
+        "forgeyields/global_solvency/transfer_remote_preserves_global_solvency",
+        "ipor/plasma_vault_redeem_split/fee_payout_bounded_by_fee_free",
+        "lagoon/guardrails/exact_compliance",
+        "nexus_mutual/ramm_price_band/sync_sets_buy_price",
+        "onedelta/caller_address_integrity/transfers_permit2_transfer_from_uses_outer_caller",
+        "t3tris/hwm_performance_fee/fee_claim_preserves_unclaimed_le_supply",
+        "uniswap_v2/pair_fee_adjusted_swap/swap_sets_reserve1",
+        "wildcat/borrow_liquidity_safety/positive_borrow_preserves_required_liquidity"
+      ]
+    },
+    {
+      "rank": 10,
+      "panel": "STRAT-50",
       "model": "xai/grok-4.7",
       "route_label": "native_provider",
       "lane_state": "completed",
@@ -498,7 +534,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "panel": "STRAT-50",
       "model": "mistral/mistral-small-latest",
       "route_label": "native_provider",
@@ -527,7 +563,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "panel": "STRAT-50",
       "model": "mistral/mistral-medium-latest",
       "route_label": "native_provider",
@@ -555,7 +591,7 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "panel": "STRAT-50",
       "model": "mistral/labs-leanstral-1-5-1",
       "route_label": "native_provider",
@@ -608,5 +644,5 @@
     }
   ],
   "dedup_row_count": 601,
-  "raw_row_count": 652
+  "raw_row_count": 651
 }

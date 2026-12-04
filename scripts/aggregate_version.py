@@ -128,6 +128,13 @@ PUBLIC_MODEL_ALIASES: dict[str, dict[str, str]] = {
         "inference_provider_id": "minimax",
         "inference_model_id": "minimax/MiniMax-M3",
     },
+    "minimax/MiniMax-M4": {
+        "model_provider_id": "minimax",
+        "model_name": "minimax-m4",
+        "display_name": "minimax-m4",
+        "inference_provider_id": "minimax",
+        "inference_model_id": "minimax/MiniMax-M4",
+    },
     "anthropic/claude-opus-5-5": {
         "model_provider_id": "anthropic",
         "model_name": "claude-opus-5.5",
